@@ -1,0 +1,160 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080b18;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  border-bottom: 1px solid #252943;
+}
+
+.logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 14px;
+  background: linear-gradient(135deg,#673bff,#00c8ff);
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+header h2 {
+  letter-spacing: 3px;
+}
+
+header p {
+  color: #999db7;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.status {
+  margin-left: auto;
+  color: #37e6a1;
+  font-size: 10px;
+}
+
+main {
+  text-align: center;
+  padding: 45px 20px 20px;
+}
+
+.hello {
+  color: #9299bd;
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+.welcome h1 {
+  font-size: 48px;
+  letter-spacing: 9px;
+  margin: 12px 0;
+  background: linear-gradient(90deg,#9c76ff,#38d7ff);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.welcome p:last-child {
+  color: #9299bd;
+  font-size: 14px;
+}
+
+.orb-container {
+  display: flex;
+  justify-content: center;
+  margin: 55px auto 35px;
+}
+
+.orb {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 35% 30%,#7861ff,#252b72 50%,#080b18 75%);
+  box-shadow: 0 0 35px #6545ff80,
+              0 0 85px #286dff45;
+  animation: pulse 3s infinite ease-in-out;
+}
+
+.orb span {
+  font-size: 65px;
+  color: #ffffff;
+  text-shadow: 0 0 25px #ffffff;
+}
+
+@keyframes pulse {
+  0%,100% {
+    transform: scale(1);
+    box-shadow: 0 0 35px #6545ff80;
+  }
+  50% {
+    transform: scale(1.07);
+    box-shadow: 0 0 65px #287dff;
+  }
+}
+
+#status {
+  color: #a7afd0;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.mic {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  border: 1px solid #7864ff;
+  background: linear-gradient(135deg,#573bce,#126fba);
+  color: white;
+  font-size: 30px;
+  box-shadow: 0 0 25px #634aff75;
+  cursor: pointer;
+}
+
+.chat-box {
+  max-width: 500px;
+  min-height: 100px;
+  margin: 40px auto 0;
+  padding: 18px;
+  background: #11172a;
+  border: 1px solid #252e4d;
+  border-radius: 18px;
+  text-align: left;
+}
+
+.bot {
+  color: #c6caff;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer {
+  color: #555d80;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 35px;
+}
+
+@media(max-width:400px) {
+  main {
+    padding-top: 35px;
+  }
+  .orb {
+    width: 165px;
+    height: 165px;
+  }
+  }
